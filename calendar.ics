@@ -5,6 +5,16 @@ NAME:Intimi Bluz
 X-WR-CALNAME:Intimi Bluz
 X-WR-TIMEZONE:Asia/Jerusalem
 BEGIN:VEVENT
+UID:a8abf9a488bfdd023a68b34991ed4a8b@merhav-bari
+DTSTAMP:20261130T063609Z
+DTSTART:20261129T210000
+DTEND:20261130T020000
+SUMMARY:DOPAMINE Sunday × Sauna Club
+DESCRIPTION:מסיבת זוגות במתחם סאונה עם ג׳קוזי\, רחבת ריקודים\, בר ומרחבי בילוי פרטיים.\nhttps://mim21.github.io/intimi-beluz-events/#event-DOPAMINE-Sunday-Sauna-Club-20261129-2100
+LOCATION:מועדון הסאונה · תל אביב
+URL:https://mim21.github.io/intimi-beluz-events/#event-DOPAMINE-Sunday-Sauna-Club-20261129-2100
+END:VEVENT
+BEGIN:VEVENT
 UID:e65104de6d76276a7f6798782f9093bf@merhav-bari
 DTSTAMP:20261130T063609Z
 DTSTART;VALUE=DATE:20261130
@@ -14,87 +24,6 @@ SUMMARY:יניב גולד (אוקאס)\, שרון רלוי וצוות מנחים
 DESCRIPTION:בהנחיית יניב גולד (אוקאס)\, שרון רלוי וצוות מנחים\nקורס בן עשרה מפגשים בימי שני על מיניות\, יחסים וטנטרה\, ללא עירום וללא מגע נועז.\nhttps://mim21.github.io/intimi-beluz-events/#event-אומנויות-האהבה-היחסים-והמיניות-מחזור-נובמבר-20261130-1800\nתאריך התחלה: 30/11/2026 · תאריך סיום: 01/02/2027
 LOCATION:בית להיוולד מחדש\, מרדכי אנילביץ 62 · תל אביב
 URL:https://mim21.github.io/intimi-beluz-events/#event-%D7%90%D7%95%D7%9E%D7%A0%D7%95%D7%99%D7%95%D7%AA-%D7%94%D7%90%D7%94%D7%91%D7%94-%D7%94%D7%99%D7%97%D7%A1%D7%99%D7%9D-%D7%95%D7%94%D7%9E%D7%99%D7%A0%D7%99%D7%95%D7%AA-%D7%9E%D7%97%D7%96%D7%95%D7%A8-%D7%A0%D7%95%D7%91%D7%9E%D7%91%D7%A8-20261130-1800
-END:VEVENT
-BEGIN:VEVENT
-UID:f7facf0e842102ab11a5fecf3a6cde7a@merhav-bari
-DTSTAMP:20261130T063609Z
-DTSTART;VALUE=DATE:20270105
-DTEND;VALUE=DATE:20270106
-RDATE;VALUE=DATE:20270309
-SUMMARY:יניב גולד (אוקאס)\, שרון רלוי וצוות מנחים — אומנויות האהבה\, היחסים והמיניות – מחזור ינואר
-DESCRIPTION:בהנחיית יניב גולד (אוקאס)\, שרון רלוי וצוות מנחים\nקורס בן עשרה מפגשים בימי שלישי על מיניות\, יחסים וטנטרה\, ללא עירום וללא מגע נועז.\nhttps://mim21.github.io/intimi-beluz-events/#event-אומנויות-האהבה-היחסים-והמיניות-מחזור-ינואר-20270105-1800\nתאריך התחלה: 05/01/2027 · תאריך סיום: 09/03/2027
-LOCATION:בית להיוולד מחדש\, מרדכי אנילביץ 62 · תל אביב
-URL:https://mim21.github.io/intimi-beluz-events/#event-%D7%90%D7%95%D7%9E%D7%A0%D7%95%D7%99%D7%95%D7%AA-%D7%94%D7%90%D7%94%D7%91%D7%94-%D7%94%D7%99%D7%97%D7%A1%D7%99%D7%9D-%D7%95%D7%94%D7%9E%D7%99%D7%A0%D7%99%D7%95%D7%AA-%D7%9E%D7%97%D7%96%D7%95%D7%A8-%D7%99%D7%A0%D7%95%D7%90%D7%A8-20270105-1800
-END:VEVENT
-BEGIN:VEVENT
-UID:2e76ca64cce821b78debbb8af3c4d1d7@merhav-bari
-DTSTAMP:20261130T063609Z
-DTSTART:20261216T140000
-DTEND:20261217T140000
-SUMMARY:רותם רם — התגלות – מסע נשי בעירום במדבר
-DESCRIPTION:בהנחיית רותם רם\nמסע נשי בן יממה במדבר לתרגול קבלה\, חופש וחיבור לגוף ולנפש דרך תנועה\, כתיבה ותהליכים קבוצתיים.\nhttps://mim21.github.io/intimi-beluz-events/#event-התגלות-מסע-נשי-בעירום-במדבר-20261216-1400
-LOCATION:חאן שקדי · נאות הכיכר
-URL:https://mim21.github.io/intimi-beluz-events/#event-%D7%94%D7%AA%D7%92%D7%9C%D7%95%D7%AA-%D7%9E%D7%A1%D7%A2-%D7%A0%D7%A9%D7%99-%D7%91%D7%A2%D7%99%D7%A8%D7%95%D7%9D-%D7%91%D7%9E%D7%93%D7%91%D7%A8-20261216-1400
-END:VEVENT
-BEGIN:VEVENT
-UID:715c5dec973d01510d99e0f3e553bef1@merhav-bari
-DTSTAMP:20261130T063609Z
-DTSTART:20261225T193000
-DTEND:20261226T000000
-SUMMARY:Winter Nights – מקדש טנטרי מונחה
-DESCRIPTION:מקדש טנטרי מונחה באיזון מגדרי לתרגול נוכחות\, גבולות\, הסכמה ומגע קשוב.\nhttps://mim21.github.io/intimi-beluz-events/#event-Winter-Nights-מקדש-טנטרי-מונחה-20261225-1930
-LOCATION:תל אביב
-URL:https://mim21.github.io/intimi-beluz-events/#event-Winter-Nights-%D7%9E%D7%A7%D7%93%D7%A9-%D7%98%D7%A0%D7%98%D7%A8%D7%99-%D7%9E%D7%95%D7%A0%D7%97%D7%94-20261225-1930
-END:VEVENT
-BEGIN:VEVENT
-UID:782b85786b9a7cf6898499cd5c190b65@merhav-bari
-DTSTAMP:20261130T063609Z
-DTSTART:20261213T190000
-DTEND:20261213T220000
-SUMMARY:יובל לוי — קבוצת פסיכודרמה תהליכית בדגש על יחסי התקשרות
-DESCRIPTION:בהנחיית יובל לוי\nקבוצת עומק בת 18 מפגשים שבועיים לחקירת יחסים ואינטימיות באמצעות פסיכודרמה\, חוויה סומטית ויחסי התקשרות.\nhttps://mim21.github.io/intimi-beluz-events/#event-קבוצת-פסיכודרמה-תהליכית-בדגש-על-יחסי-התקשרות-20261213-1900
-LOCATION:עין שמר
-URL:https://mim21.github.io/intimi-beluz-events/#event-%D7%A7%D7%91%D7%95%D7%A6%D7%AA-%D7%A4%D7%A1%D7%99%D7%9B%D7%95%D7%93%D7%A8%D7%9E%D7%94-%D7%AA%D7%94%D7%9C%D7%99%D7%9B%D7%99%D7%AA-%D7%91%D7%93%D7%92%D7%A9-%D7%A2%D7%9C-%D7%99%D7%97%D7%A1%D7%99-%D7%94%D7%AA%D7%A7%D7%A9%D7%A8%D7%95%D7%AA-20261213-1900
-END:VEVENT
-BEGIN:VEVENT
-UID:0d6b3b7d4348ed49c1f0573df641a375@merhav-bari
-DTSTAMP:20261130T063609Z
-DTSTART:20261217T180000
-DTEND:20261218T000000
-SUMMARY:גילי אור ברקן וליליה זקס סוקול — אמנות העינוג הטנטרי – עינוג האישה
-DESCRIPTION:בהנחיית גילי אור ברקן וליליה זקס סוקול\nסדנת ערב זוגית לחקירת מפת העונג\, מגע מודע וחיבור אינטימי ברוח הטנטרה.\nhttps://mim21.github.io/intimi-beluz-events/#event-אמנות-העינוג-הטנטרי-עינוג-האישה-20261217-1800
-LOCATION:פרדס חנה · פרדס חנה-כרכור
-URL:https://mim21.github.io/intimi-beluz-events/#event-%D7%90%D7%9E%D7%A0%D7%95%D7%AA-%D7%94%D7%A2%D7%99%D7%A0%D7%95%D7%92-%D7%94%D7%98%D7%A0%D7%98%D7%A8%D7%99-%D7%A2%D7%99%D7%A0%D7%95%D7%92-%D7%94%D7%90%D7%99%D7%A9%D7%94-20261217-1800
-END:VEVENT
-BEGIN:VEVENT
-UID:9901e0a97bdcd0ba913d1d55779bb22d@merhav-bari
-DTSTAMP:20261130T063609Z
-DTSTART:20261225T090000
-DTEND:20261226T170000
-SUMMARY:קרן אייל מלמד — יותר מדי – ריטריט עירוני של כתיבה דרך הגוף
-DESCRIPTION:בהנחיית קרן אייל מלמד\nריטריט כתיבה בן יומיים המשלב גוף\, נשימה\, תנועה\, שיטוט וזיכרונות ליצירת חומר כתוב חדש.\nhttps://mim21.github.io/intimi-beluz-events/#event-יותר-מדי-ריטריט-עירוני-של-כתיבה-דרך-הגוף-20261225-0900
-LOCATION:סדנאות הבית\, קיבוץ גלויות 45\, תל אביב
-URL:https://mim21.github.io/intimi-beluz-events/#event-%D7%99%D7%95%D7%AA%D7%A8-%D7%9E%D7%93%D7%99-%D7%A8%D7%99%D7%98%D7%A8%D7%99%D7%98-%D7%A2%D7%99%D7%A8%D7%95%D7%A0%D7%99-%D7%A9%D7%9C-%D7%9B%D7%AA%D7%99%D7%91%D7%94-%D7%93%D7%A8%D7%9A-%D7%94%D7%92%D7%95%D7%A3-20261225-0900
-END:VEVENT
-BEGIN:VEVENT
-UID:c3da0f2a30257b0e9819cbfbbb7e2cc9@merhav-bari
-DTSTAMP:20261130T063609Z
-DTSTART:20261204T090000
-DTEND:20261204T150000
-SUMMARY:אביגיל רות לב — אישה אורגזמית – סדנת יום לנשים
-DESCRIPTION:בהנחיית אביגיל רות לב\nסדנת יום לנשים לחיבור לחשק ולעונג באמצעות נשימה\, קול\, תנועה והיכרות עם רצפת האגן.\nhttps://mim21.github.io/intimi-beluz-events/#event-אישה-אורגזמית-סדנת-יום-לנשים-20261204-0900
-LOCATION:תל אביב (המיקום המדויק יימסר לנרשמות)
-URL:https://mim21.github.io/intimi-beluz-events/#event-%D7%90%D7%99%D7%A9%D7%94-%D7%90%D7%95%D7%A8%D7%92%D7%96%D7%9E%D7%99%D7%AA-%D7%A1%D7%93%D7%A0%D7%AA-%D7%99%D7%95%D7%9D-%D7%9C%D7%A0%D7%A9%D7%99%D7%9D-20261204-0900
-END:VEVENT
-BEGIN:VEVENT
-UID:cd0e5bccbf56ebfb53b1523cf761a42e@merhav-bari
-DTSTAMP:20261130T063609Z
-DTSTART:20261204T190000
-DTEND:20261205T000000
-SUMMARY:זהר ירום — ארוטיקה אנרגטית – סדנת אנרגיה\, תשוקה ונוכחות
-DESCRIPTION:בהנחיית זהר ירום\nסדנה חווייתית לחקירת אנרגיה ארוטית\, תשוקה ונוכחות במרחב מאוזן מגדרית.\nhttps://mim21.github.io/intimi-beluz-events/#event-ארוטיקה-אנרגטית-סדנת-אנרגיה-תשוקה-ונוכחות-20261204-1900
-LOCATION:תל אביב (המיקום המדויק יימסר לנרשמים)
-URL:https://mim21.github.io/intimi-beluz-events/#event-%D7%90%D7%A8%D7%95%D7%98%D7%99%D7%A7%D7%94-%D7%90%D7%A0%D7%A8%D7%92%D7%98%D7%99%D7%AA-%D7%A1%D7%93%D7%A0%D7%AA-%D7%90%D7%A0%D7%A8%D7%92%D7%99%D7%94-%D7%AA%D7%A9%D7%95%D7%A7%D7%94-%D7%95%D7%A0%D7%95%D7%9B%D7%97%D7%95%D7%AA-20261204-1900
 END:VEVENT
 BEGIN:VEVENT
 UID:bbcd073212f9959cf71c37aa02ca2b05@merhav-bari
@@ -117,16 +46,6 @@ LOCATION:בריכה פרטית ומקורה באזור בנימינה
 URL:https://mim21.github.io/intimi-beluz-events/#event-%D7%93%D7%99%D7%99%D7%98-%D7%96%D7%95%D7%92%D7%99-%D7%91%D7%9E%D7%99%D7%9D-%D7%95%D7%90%D7%98%D7%A1%D7%95-%D7%9E%D7%92%D7%A2-%D7%95%D7%97%D7%99%D7%91%D7%95%D7%A8-20261203-2030
 END:VEVENT
 BEGIN:VEVENT
-UID:bc208c4a51f68c4c04afb6cfc7e633e5@merhav-bari
-DTSTAMP:20261130T063609Z
-DTSTART:20261226T093000
-DTEND:20261226T193000
-SUMMARY:לירי אוזן ובן נובק — רואה לתוכי – ריטריט יום זוגי
-DESCRIPTION:בהנחיית לירי אוזן ובן נובק\nריטריט יום לזוגות להעמקת התקשורת\, הקרבה והמיניות באמצעות תרגולים\, ריברסינג ושפות אהבה.\nhttps://mim21.github.io/intimi-beluz-events/#event-רואה-לתוכי-ריטריט-יום-זוגי-20261226-0930
-LOCATION:תל אביב (המיקום המדויק יימסר לנרשמים)
-URL:https://mim21.github.io/intimi-beluz-events/#event-%D7%A8%D7%95%D7%90%D7%94-%D7%9C%D7%AA%D7%95%D7%9B%D7%99-%D7%A8%D7%99%D7%98%D7%A8%D7%99%D7%98-%D7%99%D7%95%D7%9D-%D7%96%D7%95%D7%92%D7%99-20261226-0930
-END:VEVENT
-BEGIN:VEVENT
 UID:d041565527f2d93e815a82238e6328d2@merhav-bari
 DTSTAMP:20261130T063609Z
 DTSTART:20261203T090000
@@ -135,6 +54,56 @@ SUMMARY:מרינה גלנץ — ריטריט ריפוי הילדה הפנימי�
 DESCRIPTION:בהנחיית מרינה גלנץ\nריטריט עומק לנשים המשלב קונסטלציה משפחתית\, עבודה חווייתית וחיבור לגוף לריפוי דפוסי ילדות.\nhttps://mim21.github.io/intimi-beluz-events/#event-ריטריט-ריפוי-הילדה-הפנימית-20261203-0900
 LOCATION:גן יבנה (המיקום המדויק יימסר לנרשמות)
 URL:https://mim21.github.io/intimi-beluz-events/#event-%D7%A8%D7%99%D7%98%D7%A8%D7%99%D7%98-%D7%A8%D7%99%D7%A4%D7%95%D7%99-%D7%94%D7%99%D7%9C%D7%93%D7%94-%D7%94%D7%A4%D7%A0%D7%99%D7%9E%D7%99%D7%AA-20261203-0900
+END:VEVENT
+BEGIN:VEVENT
+UID:b56e018575e022b10d167b7a6045d0cf@merhav-bari
+DTSTAMP:20261130T063609Z
+DTSTART:20261203T190000
+DTEND:20261203T210000
+SUMMARY:רן טיבי — מדיטציה חברתית – דרך כל קשת הרגשות
+DESCRIPTION:בהנחיית רן טיבי\nערב מונחה של מדיטציה חברתית המאפשרת לנוע יחד דרך קשת הרגשות.\nhttps://mim21.github.io/intimi-beluz-events/#event-מדיטציה-חברתית-דרך-כל-קשת-הרגשות-20261203-1900
+LOCATION:תל אביב
+URL:https://mim21.github.io/intimi-beluz-events/#event-%D7%9E%D7%93%D7%99%D7%98%D7%A6%D7%99%D7%94-%D7%97%D7%91%D7%A8%D7%AA%D7%99%D7%AA-%D7%93%D7%A8%D7%9A-%D7%9B%D7%9C-%D7%A7%D7%A9%D7%AA-%D7%94%D7%A8%D7%92%D7%A9%D7%95%D7%AA-20261203-1900
+END:VEVENT
+BEGIN:VEVENT
+UID:7a005a9960de433946d8f9725ee151df@merhav-bari
+DTSTAMP:20261130T063609Z
+DTSTART:20261203T200000
+DTEND:20261203T230000
+SUMMARY:גלי גאולה — מיינדפול-דאנס לזוגות
+DESCRIPTION:בהנחיית גלי גאולה\nסדנה זוגית המשלבת תנועה\, מדיטציה\, נשימה ומגע קשוב לחיזוק הנוכחות והתקשורת.\nhttps://mim21.github.io/intimi-beluz-events/#event-מיינדפול-דאנס-לזוגות-20261203-2000
+LOCATION:סטודיו פרמטה\, פלורנטין\, תל אביב
+URL:https://mim21.github.io/intimi-beluz-events/#event-%D7%9E%D7%99%D7%99%D7%A0%D7%93%D7%A4%D7%95%D7%9C-%D7%93%D7%90%D7%A0%D7%A1-%D7%9C%D7%96%D7%95%D7%92%D7%95%D7%AA-20261203-2000
+END:VEVENT
+BEGIN:VEVENT
+UID:ea4ec2da9ccff78074437eff6811e76e@merhav-bari
+DTSTAMP:20261130T063609Z
+DTSTART:20261203T200000
+DTEND:20261204T000000
+SUMMARY:אבישג מאיה זלוף — מסיבת כירבולים – מגע קשוב וגבולות
+DESCRIPTION:בהנחיית אבישג מאיה זלוף\nסדנה ואירוע חברתי לתרגול הקשבה לגוף\, תקשורת של גבולות ומגע אוהב ונוכח שאינו מיני.\nhttps://mim21.github.io/intimi-beluz-events/#event-מסיבת-כירבולים-מגע-קשוב-וגבולות-20261203-2000
+LOCATION:תל אביב (המיקום המדויק יימסר לנרשמים)
+URL:https://mim21.github.io/intimi-beluz-events/#event-%D7%9E%D7%A1%D7%99%D7%91%D7%AA-%D7%9B%D7%99%D7%A8%D7%91%D7%95%D7%9C%D7%99%D7%9D-%D7%9E%D7%92%D7%A2-%D7%A7%D7%A9%D7%95%D7%91-%D7%95%D7%92%D7%91%D7%95%D7%9C%D7%95%D7%AA-20261203-2000
+END:VEVENT
+BEGIN:VEVENT
+UID:c3da0f2a30257b0e9819cbfbbb7e2cc9@merhav-bari
+DTSTAMP:20261130T063609Z
+DTSTART:20261204T090000
+DTEND:20261204T150000
+SUMMARY:אביגיל רות לב — אישה אורגזמית – סדנת יום לנשים
+DESCRIPTION:בהנחיית אביגיל רות לב\nסדנת יום לנשים לחיבור לחשק ולעונג באמצעות נשימה\, קול\, תנועה והיכרות עם רצפת האגן.\nhttps://mim21.github.io/intimi-beluz-events/#event-אישה-אורגזמית-סדנת-יום-לנשים-20261204-0900
+LOCATION:תל אביב (המיקום המדויק יימסר לנרשמות)
+URL:https://mim21.github.io/intimi-beluz-events/#event-%D7%90%D7%99%D7%A9%D7%94-%D7%90%D7%95%D7%A8%D7%92%D7%96%D7%9E%D7%99%D7%AA-%D7%A1%D7%93%D7%A0%D7%AA-%D7%99%D7%95%D7%9D-%D7%9C%D7%A0%D7%A9%D7%99%D7%9D-20261204-0900
+END:VEVENT
+BEGIN:VEVENT
+UID:cd0e5bccbf56ebfb53b1523cf761a42e@merhav-bari
+DTSTAMP:20261130T063609Z
+DTSTART:20261204T190000
+DTEND:20261205T000000
+SUMMARY:זהר ירום — ארוטיקה אנרגטית – סדנת אנרגיה\, תשוקה ונוכחות
+DESCRIPTION:בהנחיית זהר ירום\nסדנה חווייתית לחקירת אנרגיה ארוטית\, תשוקה ונוכחות במרחב מאוזן מגדרית.\nhttps://mim21.github.io/intimi-beluz-events/#event-ארוטיקה-אנרגטית-סדנת-אנרגיה-תשוקה-ונוכחות-20261204-1900
+LOCATION:תל אביב (המיקום המדויק יימסר לנרשמים)
+URL:https://mim21.github.io/intimi-beluz-events/#event-%D7%90%D7%A8%D7%95%D7%98%D7%99%D7%A7%D7%94-%D7%90%D7%A0%D7%A8%D7%92%D7%98%D7%99%D7%AA-%D7%A1%D7%93%D7%A0%D7%AA-%D7%90%D7%A0%D7%A8%D7%92%D7%99%D7%94-%D7%AA%D7%A9%D7%95%D7%A7%D7%94-%D7%95%D7%A0%D7%95%D7%9B%D7%97%D7%95%D7%AA-20261204-1900
 END:VEVENT
 BEGIN:VEVENT
 UID:421bff47a0a3cd2172d2bbc730269a79@merhav-bari
@@ -157,24 +126,44 @@ LOCATION:בריכה פרטית מחוממת ליד בנימינה · אזור ב
 URL:https://mim21.github.io/intimi-beluz-events/#event-%D7%93%D7%99%D7%99%D7%98-%D7%9E%D7%95%D7%A9%D7%9C%D7%9D-%D7%91%D7%9E%D7%99%D7%9D-%D7%A1%D7%93%D7%A0%D7%94-%D7%96%D7%95%D7%92%D7%99%D7%AA-%D7%A9%D7%9C-%D7%9E%D7%92%D7%A2-%D7%90%D7%95%D7%94%D7%91-20261210-1930
 END:VEVENT
 BEGIN:VEVENT
-UID:b56e018575e022b10d167b7a6045d0cf@merhav-bari
+UID:782b85786b9a7cf6898499cd5c190b65@merhav-bari
 DTSTAMP:20261130T063609Z
-DTSTART:20261203T190000
-DTEND:20261203T210000
-SUMMARY:רן טיבי — מדיטציה חברתית – דרך כל קשת הרגשות
-DESCRIPTION:בהנחיית רן טיבי\nערב מונחה של מדיטציה חברתית המאפשרת לנוע יחד דרך קשת הרגשות.\nhttps://mim21.github.io/intimi-beluz-events/#event-מדיטציה-חברתית-דרך-כל-קשת-הרגשות-20261203-1900
-LOCATION:תל אביב
-URL:https://mim21.github.io/intimi-beluz-events/#event-%D7%9E%D7%93%D7%99%D7%98%D7%A6%D7%99%D7%94-%D7%97%D7%91%D7%A8%D7%AA%D7%99%D7%AA-%D7%93%D7%A8%D7%9A-%D7%9B%D7%9C-%D7%A7%D7%A9%D7%AA-%D7%94%D7%A8%D7%92%D7%A9%D7%95%D7%AA-20261203-1900
+DTSTART:20261213T190000
+DTEND:20261213T220000
+SUMMARY:יובל לוי — קבוצת פסיכודרמה תהליכית בדגש על יחסי התקשרות
+DESCRIPTION:בהנחיית יובל לוי\nקבוצת עומק בת 18 מפגשים שבועיים לחקירת יחסים ואינטימיות באמצעות פסיכודרמה\, חוויה סומטית ויחסי התקשרות.\nhttps://mim21.github.io/intimi-beluz-events/#event-קבוצת-פסיכודרמה-תהליכית-בדגש-על-יחסי-התקשרות-20261213-1900
+LOCATION:עין שמר
+URL:https://mim21.github.io/intimi-beluz-events/#event-%D7%A7%D7%91%D7%95%D7%A6%D7%AA-%D7%A4%D7%A1%D7%99%D7%9B%D7%95%D7%93%D7%A8%D7%9E%D7%94-%D7%AA%D7%94%D7%9C%D7%99%D7%9B%D7%99%D7%AA-%D7%91%D7%93%D7%92%D7%A9-%D7%A2%D7%9C-%D7%99%D7%97%D7%A1%D7%99-%D7%94%D7%AA%D7%A7%D7%A9%D7%A8%D7%95%D7%AA-20261213-1900
 END:VEVENT
 BEGIN:VEVENT
-UID:0a9f7d1e6d1fffeb2b85abac6e4cf072@merhav-bari
+UID:2e76ca64cce821b78debbb8af3c4d1d7@merhav-bari
 DTSTAMP:20261130T063609Z
-DTSTART:20261225T200000
-DTEND:20261226T000000
-SUMMARY:יניב גולד (אוקאס) ואבישג זלוף — Soft Play Party – מסיבת חנוכריסטמס
-DESCRIPTION:בהנחיית יניב גולד (אוקאס) ואבישג זלוף\nמסיבת חנוכריסטמס מונחית המשלבת מוזיקה\, תנועה ומגע רך במרחב בטוח וקשוב לגבולות.\nhttps://mim21.github.io/intimi-beluz-events/#event-Soft-Play-Party-מסיבת-חנוכריסטמס-20261225-2000
-LOCATION:בית להיוולד מחדש · תל אביב
-URL:https://mim21.github.io/intimi-beluz-events/#event-Soft-Play-Party-%D7%9E%D7%A1%D7%99%D7%91%D7%AA-%D7%97%D7%A0%D7%95%D7%9B%D7%A8%D7%99%D7%A1%D7%98%D7%9E%D7%A1-20261225-2000
+DTSTART:20261216T140000
+DTEND:20261217T140000
+SUMMARY:רותם רם — התגלות – מסע נשי בעירום במדבר
+DESCRIPTION:בהנחיית רותם רם\nמסע נשי בן יממה במדבר לתרגול קבלה\, חופש וחיבור לגוף ולנפש דרך תנועה\, כתיבה ותהליכים קבוצתיים.\nhttps://mim21.github.io/intimi-beluz-events/#event-התגלות-מסע-נשי-בעירום-במדבר-20261216-1400
+LOCATION:חאן שקדי · נאות הכיכר
+URL:https://mim21.github.io/intimi-beluz-events/#event-%D7%94%D7%AA%D7%92%D7%9C%D7%95%D7%AA-%D7%9E%D7%A1%D7%A2-%D7%A0%D7%A9%D7%99-%D7%91%D7%A2%D7%99%D7%A8%D7%95%D7%9D-%D7%91%D7%9E%D7%93%D7%91%D7%A8-20261216-1400
+END:VEVENT
+BEGIN:VEVENT
+UID:0d6b3b7d4348ed49c1f0573df641a375@merhav-bari
+DTSTAMP:20261130T063609Z
+DTSTART:20261217T180000
+DTEND:20261218T000000
+SUMMARY:גילי אור ברקן וליליה זקס סוקול — אמנות העינוג הטנטרי – עינוג האישה
+DESCRIPTION:בהנחיית גילי אור ברקן וליליה זקס סוקול\nסדנת ערב זוגית לחקירת מפת העונג\, מגע מודע וחיבור אינטימי ברוח הטנטרה.\nhttps://mim21.github.io/intimi-beluz-events/#event-אמנות-העינוג-הטנטרי-עינוג-האישה-20261217-1800
+LOCATION:פרדס חנה · פרדס חנה-כרכור
+URL:https://mim21.github.io/intimi-beluz-events/#event-%D7%90%D7%9E%D7%A0%D7%95%D7%AA-%D7%94%D7%A2%D7%99%D7%A0%D7%95%D7%92-%D7%94%D7%98%D7%A0%D7%98%D7%A8%D7%99-%D7%A2%D7%99%D7%A0%D7%95%D7%92-%D7%94%D7%90%D7%99%D7%A9%D7%94-20261217-1800
+END:VEVENT
+BEGIN:VEVENT
+UID:3ab80556c3ca14f6501f6244204cac9f@merhav-bari
+DTSTAMP:20261130T063609Z
+DTSTART:20261217T190000
+DTEND:20261217T233000
+SUMMARY:מאיה לב-קורן — לדעת לענג – סדנה לגברים
+DESCRIPTION:בהנחיית מאיה לב-קורן\nסדנה לגברים ללימוד נוכחות\, תקשורת אינטימית\, עיסוי טנטרי ועינוג נשי מודע.\nhttps://mim21.github.io/intimi-beluz-events/#event-לדעת-לענג-סדנה-לגברים-20261217-1900
+LOCATION:פרדס חנה (המיקום המדויק יימסר לנרשמים)
+URL:https://mim21.github.io/intimi-beluz-events/#event-%D7%9C%D7%93%D7%A2%D7%AA-%D7%9C%D7%A2%D7%A0%D7%92-%D7%A1%D7%93%D7%A0%D7%94-%D7%9C%D7%92%D7%91%D7%A8%D7%99%D7%9D-20261217-1900
 END:VEVENT
 BEGIN:VEVENT
 UID:3f5c669ac5c79fab97d9d6137dcc4c64@merhav-bari
@@ -187,6 +176,46 @@ LOCATION:סטודיו נגיש בתל אביב (הכתובת המדויקת תי
 URL:https://mim21.github.io/intimi-beluz-events/#event-The-THREESOME-Experience-%D7%92%D7%99%D7%9C%D7%90%D7%99-40-20261219-1330
 END:VEVENT
 BEGIN:VEVENT
+UID:715c5dec973d01510d99e0f3e553bef1@merhav-bari
+DTSTAMP:20261130T063609Z
+DTSTART:20261225T193000
+DTEND:20261226T000000
+SUMMARY:Winter Nights – מקדש טנטרי מונחה
+DESCRIPTION:מקדש טנטרי מונחה באיזון מגדרי לתרגול נוכחות\, גבולות\, הסכמה ומגע קשוב.\nhttps://mim21.github.io/intimi-beluz-events/#event-Winter-Nights-מקדש-טנטרי-מונחה-20261225-1930
+LOCATION:תל אביב
+URL:https://mim21.github.io/intimi-beluz-events/#event-Winter-Nights-%D7%9E%D7%A7%D7%93%D7%A9-%D7%98%D7%A0%D7%98%D7%A8%D7%99-%D7%9E%D7%95%D7%A0%D7%97%D7%94-20261225-1930
+END:VEVENT
+BEGIN:VEVENT
+UID:9901e0a97bdcd0ba913d1d55779bb22d@merhav-bari
+DTSTAMP:20261130T063609Z
+DTSTART:20261225T090000
+DTEND:20261226T170000
+SUMMARY:קרן אייל מלמד — יותר מדי – ריטריט עירוני של כתיבה דרך הגוף
+DESCRIPTION:בהנחיית קרן אייל מלמד\nריטריט כתיבה בן יומיים המשלב גוף\, נשימה\, תנועה\, שיטוט וזיכרונות ליצירת חומר כתוב חדש.\nhttps://mim21.github.io/intimi-beluz-events/#event-יותר-מדי-ריטריט-עירוני-של-כתיבה-דרך-הגוף-20261225-0900
+LOCATION:סדנאות הבית\, קיבוץ גלויות 45\, תל אביב
+URL:https://mim21.github.io/intimi-beluz-events/#event-%D7%99%D7%95%D7%AA%D7%A8-%D7%9E%D7%93%D7%99-%D7%A8%D7%99%D7%98%D7%A8%D7%99%D7%98-%D7%A2%D7%99%D7%A8%D7%95%D7%A0%D7%99-%D7%A9%D7%9C-%D7%9B%D7%AA%D7%99%D7%91%D7%94-%D7%93%D7%A8%D7%9A-%D7%94%D7%92%D7%95%D7%A3-20261225-0900
+END:VEVENT
+BEGIN:VEVENT
+UID:0a9f7d1e6d1fffeb2b85abac6e4cf072@merhav-bari
+DTSTAMP:20261130T063609Z
+DTSTART:20261225T200000
+DTEND:20261226T000000
+SUMMARY:יניב גולד (אוקאס) ואבישג זלוף — Soft Play Party – מסיבת חנוכריסטמס
+DESCRIPTION:בהנחיית יניב גולד (אוקאס) ואבישג זלוף\nמסיבת חנוכריסטמס מונחית המשלבת מוזיקה\, תנועה ומגע רך במרחב בטוח וקשוב לגבולות.\nhttps://mim21.github.io/intimi-beluz-events/#event-Soft-Play-Party-מסיבת-חנוכריסטמס-20261225-2000
+LOCATION:בית להיוולד מחדש · תל אביב
+URL:https://mim21.github.io/intimi-beluz-events/#event-Soft-Play-Party-%D7%9E%D7%A1%D7%99%D7%91%D7%AA-%D7%97%D7%A0%D7%95%D7%9B%D7%A8%D7%99%D7%A1%D7%98%D7%9E%D7%A1-20261225-2000
+END:VEVENT
+BEGIN:VEVENT
+UID:bc208c4a51f68c4c04afb6cfc7e633e5@merhav-bari
+DTSTAMP:20261130T063609Z
+DTSTART:20261226T093000
+DTEND:20261226T193000
+SUMMARY:לירי אוזן ובן נובק — רואה לתוכי – ריטריט יום זוגי
+DESCRIPTION:בהנחיית לירי אוזן ובן נובק\nריטריט יום לזוגות להעמקת התקשורת\, הקרבה והמיניות באמצעות תרגולים\, ריברסינג ושפות אהבה.\nhttps://mim21.github.io/intimi-beluz-events/#event-רואה-לתוכי-ריטריט-יום-זוגי-20261226-0930
+LOCATION:תל אביב (המיקום המדויק יימסר לנרשמים)
+URL:https://mim21.github.io/intimi-beluz-events/#event-%D7%A8%D7%95%D7%90%D7%94-%D7%9C%D7%AA%D7%95%D7%9B%D7%99-%D7%A8%D7%99%D7%98%D7%A8%D7%99%D7%98-%D7%99%D7%95%D7%9D-%D7%96%D7%95%D7%92%D7%99-20261226-0930
+END:VEVENT
+BEGIN:VEVENT
 UID:b32090f439f943d573260cd0f6898acb@merhav-bari
 DTSTAMP:20261130T063609Z
 DTSTART:20270102T133000
@@ -197,14 +226,15 @@ LOCATION:סטודיו נגיש בתל אביב (הכתובת המדויקת תי
 URL:https://mim21.github.io/intimi-beluz-events/#event-The-THREESOME-Experience-%D7%92%D7%99%D7%9C%D7%90%D7%99-25-40-20270102-1330
 END:VEVENT
 BEGIN:VEVENT
-UID:7a005a9960de433946d8f9725ee151df@merhav-bari
+UID:f7facf0e842102ab11a5fecf3a6cde7a@merhav-bari
 DTSTAMP:20261130T063609Z
-DTSTART:20261203T200000
-DTEND:20261203T230000
-SUMMARY:גלי גאולה — מיינדפול-דאנס לזוגות
-DESCRIPTION:בהנחיית גלי גאולה\nסדנה זוגית המשלבת תנועה\, מדיטציה\, נשימה ומגע קשוב לחיזוק הנוכחות והתקשורת.\nhttps://mim21.github.io/intimi-beluz-events/#event-מיינדפול-דאנס-לזוגות-20261203-2000
-LOCATION:סטודיו פרמטה\, פלורנטין\, תל אביב
-URL:https://mim21.github.io/intimi-beluz-events/#event-%D7%9E%D7%99%D7%99%D7%A0%D7%93%D7%A4%D7%95%D7%9C-%D7%93%D7%90%D7%A0%D7%A1-%D7%9C%D7%96%D7%95%D7%92%D7%95%D7%AA-20261203-2000
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+RDATE;VALUE=DATE:20270309
+SUMMARY:יניב גולד (אוקאס)\, שרון רלוי וצוות מנחים — אומנויות האהבה\, היחסים והמיניות – מחזור ינואר
+DESCRIPTION:בהנחיית יניב גולד (אוקאס)\, שרון רלוי וצוות מנחים\nקורס בן עשרה מפגשים בימי שלישי על מיניות\, יחסים וטנטרה\, ללא עירום וללא מגע נועז.\nhttps://mim21.github.io/intimi-beluz-events/#event-אומנויות-האהבה-היחסים-והמיניות-מחזור-ינואר-20270105-1800\nתאריך התחלה: 05/01/2027 · תאריך סיום: 09/03/2027
+LOCATION:בית להיוולד מחדש\, מרדכי אנילביץ 62 · תל אביב
+URL:https://mim21.github.io/intimi-beluz-events/#event-%D7%90%D7%95%D7%9E%D7%A0%D7%95%D7%99%D7%95%D7%AA-%D7%94%D7%90%D7%94%D7%91%D7%94-%D7%94%D7%99%D7%97%D7%A1%D7%99%D7%9D-%D7%95%D7%94%D7%9E%D7%99%D7%A0%D7%99%D7%95%D7%AA-%D7%9E%D7%97%D7%96%D7%95%D7%A8-%D7%99%D7%A0%D7%95%D7%90%D7%A8-20270105-1800
 END:VEVENT
 BEGIN:VEVENT
 UID:3ef6f9f777a9138c1b2ccf9b11abfd8c@merhav-bari
@@ -215,35 +245,5 @@ SUMMARY:תמר אלפסי — גאדריגל חורף – קייטנה הרפת�
 DESCRIPTION:בהנחיית תמר אלפסי\nסוף שבוע חברתי למבוגרים המשלב משחק\, יצירה\, חוויות משתתפים\, ארוחות משותפות ולינה.\nhttps://mim21.github.io/intimi-beluz-events/#event-גאדריגל-חורף-קייטנה-הרפתקנית-למבוגרים-20270114-1800
 LOCATION:יער המאכל\, בית לחם הגלילית
 URL:https://mim21.github.io/intimi-beluz-events/#event-%D7%92%D7%90%D7%93%D7%A8%D7%99%D7%92%D7%9C-%D7%97%D7%95%D7%A8%D7%A3-%D7%A7%D7%99%D7%99%D7%98%D7%A0%D7%94-%D7%94%D7%A8%D7%A4%D7%AA%D7%A7%D7%A0%D7%99%D7%AA-%D7%9C%D7%9E%D7%91%D7%95%D7%92%D7%A8%D7%99%D7%9D-20270114-1800
-END:VEVENT
-BEGIN:VEVENT
-UID:a8abf9a488bfdd023a68b34991ed4a8b@merhav-bari
-DTSTAMP:20261130T063609Z
-DTSTART:20261129T210000
-DTEND:20261130T020000
-SUMMARY:DOPAMINE Sunday × Sauna Club
-DESCRIPTION:מסיבת זוגות במתחם סאונה עם ג׳קוזי\, רחבת ריקודים\, בר ומרחבי בילוי פרטיים.\nhttps://mim21.github.io/intimi-beluz-events/#event-DOPAMINE-Sunday-Sauna-Club-20261129-2100
-LOCATION:מועדון הסאונה · תל אביב
-URL:https://mim21.github.io/intimi-beluz-events/#event-DOPAMINE-Sunday-Sauna-Club-20261129-2100
-END:VEVENT
-BEGIN:VEVENT
-UID:ea4ec2da9ccff78074437eff6811e76e@merhav-bari
-DTSTAMP:20261130T063609Z
-DTSTART:20261203T200000
-DTEND:20261204T000000
-SUMMARY:אבישג מאיה זלוף — מסיבת כירבולים – מגע קשוב וגבולות
-DESCRIPTION:בהנחיית אבישג מאיה זלוף\nסדנה ואירוע חברתי לתרגול הקשבה לגוף\, תקשורת של גבולות ומגע אוהב ונוכח שאינו מיני.\nhttps://mim21.github.io/intimi-beluz-events/#event-מסיבת-כירבולים-מגע-קשוב-וגבולות-20261203-2000
-LOCATION:תל אביב (המיקום המדויק יימסר לנרשמים)
-URL:https://mim21.github.io/intimi-beluz-events/#event-%D7%9E%D7%A1%D7%99%D7%91%D7%AA-%D7%9B%D7%99%D7%A8%D7%91%D7%95%D7%9C%D7%99%D7%9D-%D7%9E%D7%92%D7%A2-%D7%A7%D7%A9%D7%95%D7%91-%D7%95%D7%92%D7%91%D7%95%D7%9C%D7%95%D7%AA-20261203-2000
-END:VEVENT
-BEGIN:VEVENT
-UID:3ab80556c3ca14f6501f6244204cac9f@merhav-bari
-DTSTAMP:20261130T063609Z
-DTSTART:20261217T190000
-DTEND:20261217T233000
-SUMMARY:מאיה לב-קורן — לדעת לענג – סדנה לגברים
-DESCRIPTION:בהנחיית מאיה לב-קורן\nסדנה לגברים ללימוד נוכחות\, תקשורת אינטימית\, עיסוי טנטרי ועינוג נשי מודע.\nhttps://mim21.github.io/intimi-beluz-events/#event-לדעת-לענג-סדנה-לגברים-20261217-1900
-LOCATION:פרדס חנה (המיקום המדויק יימסר לנרשמים)
-URL:https://mim21.github.io/intimi-beluz-events/#event-%D7%9C%D7%93%D7%A2%D7%AA-%D7%9C%D7%A2%D7%A0%D7%92-%D7%A1%D7%93%D7%A0%D7%94-%D7%9C%D7%92%D7%91%D7%A8%D7%99%D7%9D-20261217-1900
 END:VEVENT
 END:VCALENDAR
