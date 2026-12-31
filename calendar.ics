@@ -6,7 +6,7 @@ X-WR-CALNAME:Intimi Bluz
 X-WR-TIMEZONE:Asia/Jerusalem
 BEGIN:VEVENT
 UID:e65104de6d76276a7f6798782f9093bf@merhav-bari
-DTSTAMP:20261231T063601Z
+DTSTAMP:20261231T214645Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 RDATE;VALUE=DATE:20270201
@@ -17,7 +17,7 @@ URL:https://mim21.github.io/intimi-beluz-events/#event-%D7%90%D7%95%D7%9E%D7%A0%
 END:VEVENT
 BEGIN:VEVENT
 UID:3ab6403fd1d5af41be8d1aafd4686753@merhav-bari
-DTSTAMP:20261231T063601Z
+DTSTAMP:20261231T214645Z
 DTSTART:20261230T183000
 DTEND:20261230T213000
 SUMMARY:גיא צור ולילית צור — נשימה לשנה החדשה – נשימה מעגלית ומדיטציית קונדליני
@@ -26,7 +26,7 @@ URL:https://mim21.github.io/intimi-beluz-events/#event-%D7%A0%D7%A9%D7%99%D7%9E%
 END:VEVENT
 BEGIN:VEVENT
 UID:2f45ff0c8f0fb3f150f51f099faa4e66@merhav-bari
-DTSTAMP:20261231T063601Z
+DTSTAMP:20261231T214645Z
 DTSTART:20261230T190000
 DTEND:20261230T220000
 SUMMARY:נעם אנקר ורותם רם — NAIMA – ערב נשי במים חמים
@@ -36,7 +36,7 @@ URL:https://mim21.github.io/intimi-beluz-events/#event-NAIMA-%D7%A2%D7%A8%D7%91-
 END:VEVENT
 BEGIN:VEVENT
 UID:e16b4f8e4e27ebcf2d59cda16684c209@merhav-bari
-DTSTAMP:20261231T063601Z
+DTSTAMP:20261231T214645Z
 DTSTART:20261231T140000
 DTEND:20261231T160000
 SUMMARY:ורד סבאג וערן שטרן — חוזרים לאהבה – ריטריט עומק לזוגות
@@ -46,7 +46,7 @@ URL:https://mim21.github.io/intimi-beluz-events/#event-%D7%97%D7%95%D7%96%D7%A8%
 END:VEVENT
 BEGIN:VEVENT
 UID:2131aa3279b19c8e578a25c618333e43@merhav-bari
-DTSTAMP:20261231T063601Z
+DTSTAMP:20261231T214645Z
 DTSTART:20261231T140000
 DTEND:20270101T123000
 SUMMARY:שרית ואליאב מייסון\, עמרי מירן וצוות מנחים — ריטריט זוגות בכרמים – יומיים של חיבור ואהבה
@@ -56,7 +56,7 @@ URL:https://mim21.github.io/intimi-beluz-events/#event-%D7%A8%D7%99%D7%98%D7%A8%
 END:VEVENT
 BEGIN:VEVENT
 UID:f6360b269382de764cda4698bc6129ea@merhav-bari
-DTSTAMP:20261231T063601Z
+DTSTAMP:20261231T214645Z
 DTSTART:20270101T180000
 DTEND:20270101T230000
 SUMMARY:שיה ואדרי — Wild Women Temple – מרחב נשי לחקירה\, חיבור ועונג
@@ -66,7 +66,7 @@ URL:https://mim21.github.io/intimi-beluz-events/#event-Wild-Women-Temple-%D7%9E%
 END:VEVENT
 BEGIN:VEVENT
 UID:b32090f439f943d573260cd0f6898acb@merhav-bari
-DTSTAMP:20261231T063601Z
+DTSTAMP:20261231T214645Z
 DTSTART:20270102T133000
 DTEND:20270102T220000
 SUMMARY:ליפז נוי — The THREESOME Experience – גילאי 25–40
@@ -76,7 +76,7 @@ URL:https://mim21.github.io/intimi-beluz-events/#event-The-THREESOME-Experience-
 END:VEVENT
 BEGIN:VEVENT
 UID:d5e2b3540fc6d08ceb1d80bb87fab374@merhav-bari
-DTSTAMP:20261231T063601Z
+DTSTAMP:20261231T214645Z
 DTSTART:20270102T170000
 DTEND:20270102T210000
 SUMMARY:אלון גושן ודודי מיכאל וייסבורט — טקס משיחה טנטרי
@@ -85,18 +85,18 @@ LOCATION:פרדס חנה
 URL:https://mim21.github.io/intimi-beluz-events/#event-%D7%98%D7%A7%D7%A1-%D7%9E%D7%A9%D7%99%D7%97%D7%94-%D7%98%D7%A0%D7%98%D7%A8%D7%99-20270102-1700
 END:VEVENT
 BEGIN:VEVENT
-UID:83d4acd93c040afceb7b06b18e56a125@merhav-bari
-DTSTAMP:20261231T063601Z
+UID:3fb736ff7a811898a469d170a4d953f4@merhav-bari
+DTSTAMP:20261231T214645Z
 DTSTART:20270102T180000
 DTEND:20270102T203000
-SUMMARY:רותם רם — סדנת זוגות במים – מגע אוהב בבריכה מחוממת
-DESCRIPTION:בהנחיית רותם רם\nסדנה זוגית חווייתית בבריכה מחוממת המשלבת מגע אוהב\, רגש\, משחקיות\, רוך ואינטימיות.\nhttps://mim21.github.io/intimi-beluz-events/#event-סדנת-זוגות-במים-מגע-אוהב-בבריכה-מחוממת-20270102-1800
+SUMMARY:רותם רם — סדנת זוגות במים – מגע אוהב בבריכה מחוממת – אזלו המקומות
+DESCRIPTION:בהנחיית רותם רם\nסדנה זוגית חווייתית בבריכה מחוממת המשלבת מגע אוהב\, רגש\, משחקיות\, רוך ואינטימיות.\nhttps://mim21.github.io/intimi-beluz-events/#event-סדנת-זוגות-במים-מגע-אוהב-בבריכה-מחוממת-אזלו-המקומות-20270102-1800
 LOCATION:בריכה פרטית מחוממת ליד בנימינה
-URL:https://mim21.github.io/intimi-beluz-events/#event-%D7%A1%D7%93%D7%A0%D7%AA-%D7%96%D7%95%D7%92%D7%95%D7%AA-%D7%91%D7%9E%D7%99%D7%9D-%D7%9E%D7%92%D7%A2-%D7%90%D7%95%D7%94%D7%91-%D7%91%D7%91%D7%A8%D7%99%D7%9B%D7%94-%D7%9E%D7%97%D7%95%D7%9E%D7%9E%D7%AA-20270102-1800
+URL:https://mim21.github.io/intimi-beluz-events/#event-%D7%A1%D7%93%D7%A0%D7%AA-%D7%96%D7%95%D7%92%D7%95%D7%AA-%D7%91%D7%9E%D7%99%D7%9D-%D7%9E%D7%92%D7%A2-%D7%90%D7%95%D7%94%D7%91-%D7%91%D7%91%D7%A8%D7%99%D7%9B%D7%94-%D7%9E%D7%97%D7%95%D7%9E%D7%9E%D7%AA-%D7%90%D7%96%D7%9C%D7%95-%D7%94%D7%9E%D7%A7%D7%95%D7%9E%D7%95%D7%AA-20270102-1800
 END:VEVENT
 BEGIN:VEVENT
 UID:ea214b237d21cf8cea644d4fa9a76cb6@merhav-bari
-DTSTAMP:20261231T063601Z
+DTSTAMP:20261231T214645Z
 DTSTART:20270102T180000
 DTEND:20270102T230000
 SUMMARY:אדם לביא — בריאת מציאות דרך הגוף – ריטריט ערב לשנה החדשה
@@ -106,7 +106,7 @@ URL:https://mim21.github.io/intimi-beluz-events/#event-%D7%91%D7%A8%D7%99%D7%90%
 END:VEVENT
 BEGIN:VEVENT
 UID:27a03b8504a88f6a15f3f827362f38a8@merhav-bari
-DTSTAMP:20261231T063601Z
+DTSTAMP:20261231T214645Z
 DTSTART:20270102T180000
 DTEND:20270102T220000
 SUMMARY:תמיר ארז — טקס זימון זוגיות
@@ -116,7 +116,7 @@ URL:https://mim21.github.io/intimi-beluz-events/#event-%D7%98%D7%A7%D7%A1-%D7%96
 END:VEVENT
 BEGIN:VEVENT
 UID:1524c490c394f56f9c16da83837ed38e@merhav-bari
-DTSTAMP:20261231T063601Z
+DTSTAMP:20261231T214645Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 RDATE;VALUE=DATE:20270309
@@ -127,7 +127,7 @@ URL:https://mim21.github.io/intimi-beluz-events/#event-%D7%90%D7%95%D7%9E%D7%A0%
 END:VEVENT
 BEGIN:VEVENT
 UID:9969a7f821167cb00b3c2b910e71d615@merhav-bari
-DTSTAMP:20261231T063601Z
+DTSTAMP:20261231T214645Z
 DTSTART:20270105T203000
 DTEND:20270105T223000
 SUMMARY:ד״ר אלונה כרמל — אהיה מאושרת כש...
@@ -137,7 +137,7 @@ URL:https://mim21.github.io/intimi-beluz-events/#event-%D7%90%D7%94%D7%99%D7%94-
 END:VEVENT
 BEGIN:VEVENT
 UID:61dded67bec284e12872bc8be4dee4a6@merhav-bari
-DTSTAMP:20261231T063601Z
+DTSTAMP:20261231T214645Z
 DTSTART:20270106T200000
 DTEND:20270107T000000
 SUMMARY:הכרבולייה – חגיגת שנתיים
@@ -147,7 +147,7 @@ URL:https://mim21.github.io/intimi-beluz-events/#event-%D7%94%D7%9B%D7%A8%D7%91%
 END:VEVENT
 BEGIN:VEVENT
 UID:5c7da7b734bc787e6561e46747be8029@merhav-bari
-DTSTAMP:20261231T063601Z
+DTSTAMP:20261231T214645Z
 DTSTART:20270106T200000
 DTEND:20270106T223000
 SUMMARY:ערן אולניק — ערב היכרות לקראת קבוצת פסיכודרמה
@@ -157,7 +157,7 @@ URL:https://mim21.github.io/intimi-beluz-events/#event-%D7%A2%D7%A8%D7%91-%D7%94
 END:VEVENT
 BEGIN:VEVENT
 UID:ae6820eaac6443e7a20c11329ec083fa@merhav-bari
-DTSTAMP:20261231T063601Z
+DTSTAMP:20261231T214645Z
 DTSTART:20270108T100000
 DTEND:20270108T120000
 SUMMARY:גילי ברקן — Restart – מסע חקירה טנטרי לזוגות
@@ -166,8 +166,18 @@ LOCATION:עדנים
 URL:https://mim21.github.io/intimi-beluz-events/#event-Restart-%D7%9E%D7%A1%D7%A2-%D7%97%D7%A7%D7%99%D7%A8%D7%94-%D7%98%D7%A0%D7%98%D7%A8%D7%99-%D7%9C%D7%96%D7%95%D7%92%D7%95%D7%AA-20270108-1000
 END:VEVENT
 BEGIN:VEVENT
+UID:1878da730e63d2759ecb5744614ed46a@merhav-bari
+DTSTAMP:20261231T214645Z
+DTSTART:20270109T180000
+DTEND:20270109T203000
+SUMMARY:אלונה סודרי — דייט זוגי במים – ואטסו\, מגע וחיבור
+DESCRIPTION:בהנחיית אלונה סודרי\nערב זוגי בבריכה חמה המשלב תרגילי מגע\, מיינדפולנס ווואטסו הדדי בקבוצה של עד חמישה זוגות.\nhttps://mim21.github.io/intimi-beluz-events/#event-דייט-זוגי-במים-ואטסו-מגע-וחיבור-20270109-1800
+LOCATION:בריכה פרטית מקורה ומחוממת באזור בנימינה
+URL:https://mim21.github.io/intimi-beluz-events/#event-%D7%93%D7%99%D7%99%D7%98-%D7%96%D7%95%D7%92%D7%99-%D7%91%D7%9E%D7%99%D7%9D-%D7%95%D7%90%D7%98%D7%A1%D7%95-%D7%9E%D7%92%D7%A2-%D7%95%D7%97%D7%99%D7%91%D7%95%D7%A8-20270109-1800
+END:VEVENT
+BEGIN:VEVENT
 UID:722490166bd8fb1703f8ff71be735e57@merhav-bari
-DTSTAMP:20261231T063601Z
+DTSTAMP:20261231T214645Z
 DTSTART:20270112T203000
 DTEND:20270112T223000
 SUMMARY:תמר אילן — נוכחות והקשבה דרך מודל התשוקה
@@ -177,7 +187,7 @@ URL:https://mim21.github.io/intimi-beluz-events/#event-%D7%A0%D7%95%D7%9B%D7%97%
 END:VEVENT
 BEGIN:VEVENT
 UID:3ef6f9f777a9138c1b2ccf9b11abfd8c@merhav-bari
-DTSTAMP:20261231T063601Z
+DTSTAMP:20261231T214645Z
 DTSTART:20270114T180000
 DTEND:20270116T170000
 SUMMARY:תמר אלפסי — גאדריגל חורף – קייטנה הרפתקנית למבוגרים
@@ -187,7 +197,7 @@ URL:https://mim21.github.io/intimi-beluz-events/#event-%D7%92%D7%90%D7%93%D7%A8%
 END:VEVENT
 BEGIN:VEVENT
 UID:a7d97044948e2bf915b620e8c4212e18@merhav-bari
-DTSTAMP:20261231T063601Z
+DTSTAMP:20261231T214645Z
 DTSTART:20270119T210000
 DTEND:20270119T230000
 SUMMARY:סיגל לוי שמואלי — להיות החברה הכי טובה של עצמי
@@ -196,8 +206,18 @@ LOCATION:זום – קהילת נשות אש ואדמה נשית · אונליי
 URL:https://mim21.github.io/intimi-beluz-events/#event-%D7%9C%D7%94%D7%99%D7%95%D7%AA-%D7%94%D7%97%D7%91%D7%A8%D7%94-%D7%94%D7%9B%D7%99-%D7%98%D7%95%D7%91%D7%94-%D7%A9%D7%9C-%D7%A2%D7%A6%D7%9E%D7%99-20270119-2100
 END:VEVENT
 BEGIN:VEVENT
+UID:54b38df117c11d2bcdba8ee63f54c1ed@merhav-bari
+DTSTAMP:20261231T214645Z
+DTSTART:20270121T193000
+DTEND:20270121T220000
+SUMMARY:רותם רם — סדנת זוגות במים – מגע אוהב בבריכה מחוממת
+DESCRIPTION:בהנחיית רותם רם\nסדנה זוגית בבריכה מחוממת המשלבת מגע אוהב\, תנועה וטיפול וואטסו הדדי.\nhttps://mim21.github.io/intimi-beluz-events/#event-סדנת-זוגות-במים-מגע-אוהב-בבריכה-מחוממת-20270121-1930
+LOCATION:בריכה פרטית מחוממת ליד בנימינה
+URL:https://mim21.github.io/intimi-beluz-events/#event-%D7%A1%D7%93%D7%A0%D7%AA-%D7%96%D7%95%D7%92%D7%95%D7%AA-%D7%91%D7%9E%D7%99%D7%9D-%D7%9E%D7%92%D7%A2-%D7%90%D7%95%D7%94%D7%91-%D7%91%D7%91%D7%A8%D7%99%D7%9B%D7%94-%D7%9E%D7%97%D7%95%D7%9E%D7%9E%D7%AA-20270121-1930
+END:VEVENT
+BEGIN:VEVENT
 UID:49dbd4a4bbc708ef47dbf96de9292f7a@merhav-bari
-DTSTAMP:20261231T063601Z
+DTSTAMP:20261231T214645Z
 DTSTART:20270123T173000
 DTEND:20270123T220000
 SUMMARY:חגית משאלי (מוהאנה) ואננדה — Sacred Play – סדנת טנטרה ו-BDSM לזוגות
@@ -207,7 +227,7 @@ URL:https://mim21.github.io/intimi-beluz-events/#event-Sacred-Play-%D7%A1%D7%93%
 END:VEVENT
 BEGIN:VEVENT
 UID:5ed1b44d3c1f18530100ed2241e1006b@merhav-bari
-DTSTAMP:20261231T063601Z
+DTSTAMP:20261231T214645Z
 DTSTART:20270126T203000
 DTEND:20270126T223000
 SUMMARY:דפנה גור — לשחרר את הפצע המיני שלי
@@ -217,7 +237,7 @@ URL:https://mim21.github.io/intimi-beluz-events/#event-%D7%9C%D7%A9%D7%97%D7%A8%
 END:VEVENT
 BEGIN:VEVENT
 UID:a8a150460e4c53636e0ad4b34b2b90ed@merhav-bari
-DTSTAMP:20261231T063601Z
+DTSTAMP:20261231T214645Z
 DTSTART:20270127T140000
 DTEND:20270128T140000
 SUMMARY:רותם רם ולירז סיאני לופז — התגלות – מסע נשי עירום במדבר
@@ -227,7 +247,7 @@ URL:https://mim21.github.io/intimi-beluz-events/#event-%D7%94%D7%AA%D7%92%D7%9C%
 END:VEVENT
 BEGIN:VEVENT
 UID:dc06a14bb91417f3c7201325328da129@merhav-bari
-DTSTAMP:20261231T063601Z
+DTSTAMP:20261231T214645Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 RDATE;VALUE=DATE:20270419
@@ -238,7 +258,7 @@ URL:https://mim21.github.io/intimi-beluz-events/#event-%D7%90%D7%95%D7%9E%D7%A0%
 END:VEVENT
 BEGIN:VEVENT
 UID:b18e52db54a0c140b998fcac9de37947@merhav-bari
-DTSTAMP:20261231T063601Z
+DTSTAMP:20261231T214645Z
 DTSTART:20270216T203000
 DTEND:20270216T223000
 SUMMARY:אסנת לביא — יסוד האש מול יסוד האדמה שבגוף ובמחזוריות הנשית
@@ -248,7 +268,7 @@ URL:https://mim21.github.io/intimi-beluz-events/#event-%D7%99%D7%A1%D7%95%D7%93-
 END:VEVENT
 BEGIN:VEVENT
 UID:d0c3d4dc61a2af0550f978892e90c8fc@merhav-bari
-DTSTAMP:20261231T063601Z
+DTSTAMP:20261231T214645Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 RDATE;VALUE=DATE:20270726
